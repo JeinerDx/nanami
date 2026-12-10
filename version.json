@@ -1,0 +1,7 @@
+{
+  "version": "7.1",
+  "instalador": "https://github.com/JeinerDx/nanami/releases/download/v7.1/Nanami_Setup.exe",
+  "sha256": "613e25f7681ac113a44b219fe63a989fd19700d14cf36e2d4e8e353437847266",
+  "notas": "Primera version con actualizacion automatica",
+  "enlace": "https://github.com/JeinerDx/nanami/releases/tag/v7.1"
+}
