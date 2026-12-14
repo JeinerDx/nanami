@@ -1,7 +1,7 @@
 {
-  "version": "7.2",
-  "instalador": "https://github.com/JeinerDx/nanami/releases/download/v7.2/Nanami_Setup.exe",
-  "sha256": "c0b2bdd8dddebbe8dfd26d36e6bbce46c09e863f3e731783c7664fe34e8ab770",
-  "notas": "Version de prueba de la actualizacion automatica",
-  "enlace": "https://github.com/JeinerDx/nanami/releases/tag/v7.2"
+  "version": "7.3",
+  "instalador": "https://github.com/JeinerDx/nanami/releases/download/v7.3/Nanami_Setup.exe",
+  "sha256": "2f52df1c5645a2b96270acf1410d3b6a1d117ccef74718794c2de818d8a85711",
+  "notas": "Nuevo asistente de Premiere (copia el ritmo de un video y corta silencios), ventana de órdenes rediseñada, convertidor que conserva las imágenes y más estabilidad con OBS (RAM y micrófono más tranquilos).",
+  "enlace": "https://github.com/JeinerDx/nanami/releases/tag/v7.3"
 }
